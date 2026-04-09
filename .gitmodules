@@ -1,0 +1,3 @@
+[submodule "gasbuddy-mcp-price-tracker"]
+	path = gasbuddy-mcp-price-tracker
+	url = https://github.com/jimmytwei/gasbuddy-mcp-price-tracker

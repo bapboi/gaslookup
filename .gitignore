@@ -1,0 +1,14 @@
+
+gasdata.db
+
+appsettings.json
+appsettings.Development.json
+
+venv/
+.venv/
+__pycache__/
+
+bin/
+obj/
+
+.DS_Store
