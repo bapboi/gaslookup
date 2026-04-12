@@ -1,4 +1,4 @@
-i## gas station finder
+## gas station finder
 
 small dotnet mvc project for class embedding a google maps map and marking the cheapest gas stations nearby based on their price per regular, caching into a local db
 
